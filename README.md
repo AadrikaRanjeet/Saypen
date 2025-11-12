@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎤 EchoNote — Voice to Text Notes App
 
 > Speak your thoughts, save your ideas.
@@ -34,3 +35,7 @@ Built with **React**, **TailwindCSS**, and the **Web Speech API**, it works dire
 git clone https://github.com/AadrikaRanjeet/Saypen.git
 cd Saypen
 ```
+=======
+# Saypen
+Speak it, save it. A voice-powered note app built with React + Web Speech API.
+>>>>>>> 1a3fe250ac9588e40b74b33f3698f6b446afc646
